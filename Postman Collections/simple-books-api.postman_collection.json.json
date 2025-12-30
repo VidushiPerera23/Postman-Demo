@@ -1,0 +1,21 @@
+{
+	"info": {
+		"_postman_id": "726c2b61-d0b8-4835-8f83-3bc9d8dfbd94",
+		"name": "Books",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "staus",
+			"id": "d37e09f6-9873-45cc-b159-03b2ee305658",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
